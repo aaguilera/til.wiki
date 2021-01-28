@@ -1,6 +1,3 @@
-# Benvinguts al wiki de TIL UPC!
-
-
 * [Manage your hosts file like a pro! - GitHub](https://github.com/guumaster/hostctl)
 
 * [Best practices for managing and storing secrets including API keys and other credentials [2020] - GitGuardian](https://blog.gitguardian.com/secrets-api-management/)
