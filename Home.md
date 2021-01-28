@@ -16,3 +16,5 @@
 * Es poden crear enllaços directes a sales de Google Meet a partir del nom simbòlic de la sala (útil per guardar sales als bookmarks del navegador). L'enllaç ha de tenir aquesta estructura: https://g.co/meet/nom-simbolic-de-la-sala
 
 * [direnv](https://direnv.net/) - una extensió per a la shell que permet assignar/desassignar variables d'entorn depenent del directori actual.
+
+* [LiveHosts](https://addons.mozilla.org/en-US/firefox/addon/livehosts/) - extensió per al Firefox que permet modificar el mapejat host/IP sense modificar el fitxer `hosts` del sistema.
