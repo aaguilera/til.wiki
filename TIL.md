@@ -15,3 +15,5 @@
 * [direnv](https://direnv.net/) - una extensió per a la shell que permet assignar/desassignar variables d'entorn depenent del directori actual.
 
 * [LiveHosts](https://addons.mozilla.org/en-US/firefox/addon/livehosts/) - extensió per al Firefox que permet modificar el mapejat host/IP sense modificar el fitxer `hosts` del sistema.
+
+* Es poden crear enllaços directes a un compte de Gmail (útil si feu servir més d'un compte de Gmail simultàniament al mateix navegador). L'enllaç tindria la següent estructura: https://mail.google.com/mail/u/adreça@gmail.com (també serveix per a adreces UPC).
